@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "kind": "html",
+  "title": "claude-code-web/src/public/index.html",
+  "entry": "claude-code-web/src/public/index.html",
+  "renderer": "html",
+  "status": "complete",
+  "exports": [
+    "html",
+    "pdf",
+    "zip"
+  ],
+  "createdAt": "2026-12-10T23:13:24.162Z",
+  "updatedAt": "2026-12-10T23:13:24.162Z",
+  "metadata": {
+    "inferred": true,
+    "reconciled": true
+  }
+}
